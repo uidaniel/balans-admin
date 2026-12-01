@@ -199,22 +199,22 @@ balans.ng
   {
     id: "2026-12-01-happy-new-month",
     date: "2026-12-01",
-    title: "Happy new month. (December)",
+    title: "Happy new month. Welcome, December.",
     kind: "Poster",
     slides: 1,
     instagram: {
-      caption: `Happy new month!
+      caption: `Happy new month, and welcome to December.
 
-December is here: the busiest month of the year, with events, shoots, gigs and gifts. Wrap every job in an invoice. Type the job on WhatsApp, check the draft Balans makes, and send it. Your client pays you straight into your bank.
+The busiest month of the year is here: events, shoots, gigs and gifts. Wrap every job in an invoice. Type it on WhatsApp, check the draft Balans makes, and send it. Your client pays you straight into your bank.
 
 balans.ng
 
 #HappyNewMonth #December ${TAGS}`,
     },
     x: {
-      caption: `Happy new month.
+      caption: `Happy new month. Welcome, December.
 
-December is here. Wrap every job in an invoice on WhatsApp with Balans.
+Wrap every December job in an invoice, on WhatsApp with Balans.
 
 balans.ng
 
