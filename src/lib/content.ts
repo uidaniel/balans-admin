@@ -197,22 +197,22 @@ balans.ng
     note: "On X, post the four message slides (2 to 5); the cover is for Instagram.",
   },
   {
-    id: "2026-12-01-wrap-up-the-year",
+    id: "2026-12-01-welcome-to-december",
     date: "2026-12-01",
-    title: "Wrap up the year.",
+    title: "Welcome to December.",
     kind: "Poster",
     slides: 1,
     instagram: {
-      caption: `Wrap up the year: invoice every December job.
+      caption: `Happy new month, and welcome to December.
 
-December is the busiest month for events, shoots and gigs, and the busy jobs are the ones that slip through unbilled. Create the invoice on WhatsApp with Balans, and your client pays you straight into your bank.
+The busiest month of the year: events, shoots, gigs and gifts. Wrap every job in an invoice. Create it on WhatsApp with Balans, and your client pays you straight into your bank.
 
 Your first 3 invoices are free. Start at balans.ng
 
 ${TAGS}`,
     },
     x: {
-      caption: `Wrap up the year. Invoice every December job.
+      caption: `Welcome to December. Wrap every job in an invoice.
 
 Create it on WhatsApp with Balans. Your client pays you straight into your bank.
 
