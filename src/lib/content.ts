@@ -197,28 +197,28 @@ balans.ng
     note: "On X, post the four message slides (2 to 5); the cover is for Instagram.",
   },
   {
-    id: "2026-12-01-welcome-to-december",
+    id: "2026-12-01-happy-new-month",
     date: "2026-12-01",
-    title: "Welcome to December.",
+    title: "Happy new month. (December)",
     kind: "Poster",
     slides: 1,
     instagram: {
-      caption: `Happy new month, and welcome to December.
+      caption: `Happy new month!
 
-The busiest month of the year: events, shoots, gigs and gifts. Wrap every job in an invoice. Create it on WhatsApp with Balans, and your client pays you straight into your bank.
-
-Your first 3 invoices are free. Start at balans.ng
-
-${TAGS}`,
-    },
-    x: {
-      caption: `Welcome to December. Wrap every job in an invoice.
-
-Create it on WhatsApp with Balans. Your client pays you straight into your bank.
+December is here: the busiest month of the year, with events, shoots, gigs and gifts. Wrap every job in an invoice. Type the job on WhatsApp, check the draft Balans makes, and send it. Your client pays you straight into your bank.
 
 balans.ng
 
-${X_TAGS}`,
+#HappyNewMonth #December ${TAGS}`,
+    },
+    x: {
+      caption: `Happy new month.
+
+December is here. Wrap every job in an invoice on WhatsApp with Balans.
+
+balans.ng
+
+#HappyNewMonth #SmallBusinessNigeria`,
     },
   },
 ];
